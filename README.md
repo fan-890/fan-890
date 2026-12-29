@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm 金凡皓 (fan-890)
 
-<!--
-**fan-890/fan-890** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+山东农业大学本科生，专注前端开发与交互界面设计。目前正在参加 **魔搭 AI 公开赛 2027**，在团队中负责 **前端界面与演示材料**。
 
-Here are some ideas to get you started:
+## 精选项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **agent-status-dashboard**（桌面智能体状态看板）：纯前端单页控制台，模拟展示智能体状态（空闲 / 执行中 / 待确认）、任务进度条、高风险操作确认弹窗与模型切换，零依赖双击即可演示。（仓库：`fan-890/agent-status-dashboard`）
+- - **agent-confirm-car涵盖低 / 中 / 高三色风险等级标签、「批准 / 拒绝 / 查看详情」交互与完整状态演示页。（仓库：`fan-890/agent-confirm-cards`）
+  -
+  - ## 技能栈
+  -
+  - - **前端基础**：HTML5 · CSS3 · JavaScript (ES6+)
+    - - **界面与组件**：响应式布局 · 状态管理 · 交互原型与组件封装
+      - - **工程协作**：Git · GitHub · Markdown 文档与演示材料制作
+        -
+        - ## 当前动态
+        -
+        - - 参赛：**魔搭 AI 公开赛 2027**（团队负责前端界面与演示材料）
+          - - GitHub 主页：`@fan-890`ds**（智能体确认卡片组件库）：纯 HTML + CSS + JS 的可复用确认卡片 UI 组件库，
